@@ -1,0 +1,8 @@
+#setup before program 
+you enter your grades for 5 classes and your avalible study time 
+
+#what the program does 
+step 1)[done] the program sorts the grades from lowest to highest for each class depending on what the grade is .
+step 2)[not started] next the program determines what classes you need to study for the most (which class you have the lowest grade for) 
+step 3)[not started] it then splits the avalible study time into diffrent parts for each class 
+step 4)[not started] finally the program prints out how much time you should spend studying for each of your 5 classes
